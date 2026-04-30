@@ -1,19 +1,4 @@
 <h1 align="center">Hi 👋, I'm Ahmed</h1>
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&lines=Software+Engineer;Frontend+Development;Mobile+Development;UI%2FUX+Design" alt="Typing SVG" />
-</p>
-
----
-
-### 👨‍💻 About Me
-I am a **Software Engineer** dedicated to building high-performance applications across web and mobile platforms. I bridge the gap between complex logic and intuitive design, ensuring every project is scalable, efficient, and visually engaging.
-
-* 🌐 **Web Excellence**: Architecting responsive and dynamic user interfaces using **React** and the modern **Vite** ecosystem.
-* 📱 **Mobile Mastery**: Developing seamless, cross-platform mobile experiences with **React Native** and **Expo**.
-* 🎨 **Design Driven**: Transforming creative concepts into interactive prototypes using **Figma** for precise UI/UX design.
-* 🎮 **Game Development**: Passionate about coding games as a hobby using **Unity**.
-
----
 
 ### 🚀 Technologies & Tools I Use
 
